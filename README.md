@@ -19,8 +19,21 @@ Accuracy saturates near 100 percent here, so contribute a robustness analysis wi
 
 ## Results (held-out test split)
 <!-- RESULTS -->
-_not run yet_
+| run | model | test metrics |
+|---|---|---|
+| baseline | resnet50.a1_in1k | auc=1.0000, accuracy=0.9994, macro_f1=0.9994, balanced_accuracy=0.9994 |
+| **ours** | convnext_small.fb_in22k_ft_in1k | auc=1.0000, accuracy=0.9994, macro_f1=0.9994, balanced_accuracy=0.9994 |
+
+![confusion.png](results/07_lung_colon_histopathology/confusion.png)
+![roc.png](results/07_lung_colon_histopathology/roc.png)
+![curves.png](results/07_lung_colon_histopathology/curves.png)
+![gradcam.png](results/07_lung_colon_histopathology/gradcam.png)
 <!-- /RESULTS -->
+
+<!-- NOTES -->
+### Notes on these results
+Test set: 1,800 images. Both models score 99.94%, so this benchmark is saturated. LC25000 was created by augmenting about 1,250 original photographs to 25,000 images and the split here is by image, so near-duplicates of training images can appear in the test set. These numbers say little about real clinical performance.
+<!-- /NOTES -->
 
 ## Reproduce
 1. Click the Colab badge, choose a GPU runtime, run all cells (about 20-60 min depending on the project).

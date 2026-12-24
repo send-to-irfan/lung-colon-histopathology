@@ -1,0 +1,153 @@
+{
+  "history": [
+    [
+      {
+        "epoch": 1,
+        "train_loss": 0.67895205614676,
+        "val_score": 0.7677817891805085
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.48033514994246357,
+        "val_score": 0.9815611133183191
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.4392287728895668,
+        "val_score": 0.988826728462973
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.4204693801757943,
+        "val_score": 0.9938547366162428
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.40605797362691576,
+        "val_score": 0.9960893778466999
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.3977764553696145,
+        "val_score": 0.9960893778466999
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.39523086827674897,
+        "val_score": 0.9972066984619286
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.39474005235060483,
+        "val_score": 0.9977653456925946
+      }
+    ]
+  ],
+  "name": "07_lung_colon_histopathology",
+  "task": "classification",
+  "classes": [
+    "colon_aca",
+    "colon_n",
+    "lung_aca",
+    "lung_n",
+    "lung_scc"
+  ],
+  "model": "convnext_small.fb_in22k_ft_in1k",
+  "img_size": 256,
+  "folds": 1,
+  "val_best": [
+    0.9977653456925946
+  ],
+  "n_train_val": 10200,
+  "n_test": 1800,
+  "test": {
+    "accuracy": 0.9994444444444445,
+    "balanced_accuracy": 0.9994459833795014,
+    "macro_f1": 0.9994413135374177,
+    "kappa": 0.9993055432310913,
+    "n": 1800,
+    "auc": 0.9999976753489779,
+    "confusion_matrix": [
+      [
+        360,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        365,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        360,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        359,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        355
+      ]
+    ],
+    "report": {
+      "colon_aca": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 360.0
+      },
+      "colon_n": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 365.0
+      },
+      "lung_aca": {
+        "precision": 1.0,
+        "recall": 0.997229916897507,
+        "f1-score": 0.9986130374479889,
+        "support": 361.0
+      },
+      "lung_n": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 359.0
+      },
+      "lung_scc": {
+        "precision": 0.9971910112359551,
+        "recall": 1.0,
+        "f1-score": 0.9985935302390999,
+        "support": 355.0
+      },
+      "accuracy": 0.9994444444444445,
+      "macro avg": {
+        "precision": 0.999438202247191,
+        "recall": 0.9994459833795014,
+        "f1-score": 0.9994413135374177,
+        "support": 1800.0
+      },
+      "weighted avg": {
+        "precision": 0.9994460049937579,
+        "recall": 0.9994444444444445,
+        "f1-score": 0.9994444498631135,
+        "support": 1800.0
+      }
+    }
+  }
+}
