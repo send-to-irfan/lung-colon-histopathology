@@ -1,6 +1,6 @@
 # Lung and Colon Cancer Histopathology (LC25000)
 
-[![Open in Colab]( https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/send-to-irfan/maia-lung-colon-histopathology/blob/main/notebooks/train_colab.ipynb)
+[![Open in Colab]( https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/send-to-irfan/lung-colon-histopathology/blob/main/notebooks/train_colab.ipynb)
 
 **Modality:** Histopathology
 **Dataset:** [andrewmvd/lung-and-colon-cancer-histopathological-images](https://www.kaggle.com/datasets/andrewmvd/lung-and-colon-cancer-histopathological-images)
